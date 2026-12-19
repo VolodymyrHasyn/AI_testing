@@ -1,6 +1,8 @@
+/** Faithfulness: LLM Judge перевіряє підтримку тверджень контекстом; поріг 0.85. */
 
 import { evaluateWithJudge } from '../judge';
 
+/** Оцінює, чи фактичні твердження відповіді підтверджені контекстом. Делегує оцінювання evaluateWithJudge. */
 export async function evaluateFaithfulness(
   answer: string,
   context: string

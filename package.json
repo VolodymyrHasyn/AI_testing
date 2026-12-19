@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "playwright test",
+    "test:unit": "playwright test tests/evaluator-unit.spec.ts",
+    "test:ai": "playwright test tests/default-test.spec.ts tests/parametric-test.spec.ts tests/advanced-ai.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",

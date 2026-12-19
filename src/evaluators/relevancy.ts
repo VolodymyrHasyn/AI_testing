@@ -1,5 +1,7 @@
+/** Relevancy: LLM Judge оцінює, чи відповідає текст саме на запитання; поріг 0.8. */
 import { evaluateWithJudge } from '../judge';
 
+/** Оцінює, чи відповідь стосується питання; НЕ перевіряє фактичну правильність. Делегує оцінювання evaluateWithJudge. */
 export async function evaluateRelevancy(
   question: string,
   answer: string
